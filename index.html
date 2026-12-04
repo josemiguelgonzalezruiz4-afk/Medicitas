@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#064f4b">
+        <title>Inicio de sesión · MEDICITAS</title>
+        <link rel="stylesheet" href="recursos/base.css">
+        <link rel="stylesheet" href="inicio/estilos.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#contenido">Saltar al contenido</a>
+        <div class="auth-layout demo-entry">
+            <aside class="auth-aside">
+                <a class="brand" href="index.html" aria-label="MEDICITAS, inicio"><span class="brand-mark" aria-hidden="true"></span><span>MEDICITAS</span></a>
+                <div class="auth-story">
+                    <p class="kicker">Cuidar empieza por conectar</p>
+                    <h2>Más cerca de tus pacientes.</h2>
+                    <p>Organiza la agenda y consulta la información de atención desde un solo espacio.</p>
+                    <section class="auth-preview" aria-label="Ejemplo de agenda">
+                        <div class="auth-preview-title">
+                            <h3>Tu agenda</h3><span class="badge badge--confirmed">3 citas de ejemplo</span>
+                        </div>
+                        <small>Agenda de la mañana</small>
+                        <table aria-label="Citas ficticias de ejemplo">
+                            <tbody>
+                                <tr>
+                                    <td>09:00</td>
+                                    <td>Consulta general</td>
+                                    <td><span class="badge badge--confirmed">Confirmada</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>09:30</td>
+                                    <td>Control odontológico</td>
+                                    <td><span class="badge badge--confirmed">Confirmada</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>10:00</td>
+                                    <td>Consulta de psicología</td>
+                                    <td><span class="badge badge--pending">Pendiente</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </section>
+                </div>
+                <p class="auth-caption">Citas · Pacientes · Historias clínicas · Reportes</p>
+            </aside>
+            <main class="auth-main" id="contenido">
+                <p class="auth-top"><a href="#ayuda">Acerca de la demostración</a>
+                </p>
+                <div class="auth-content">
+                    <h1>Inicio de sesión</h1>
+                    <p id="datos-prueba">Selecciona un perfil e ingresa un usuario y una contraseña de prueba.</p>
+                    <fieldset class="static-login" id="perfiles">
+                        <legend>Selecciona tu perfil</legend>
+                        <input class="role-control" type="radio" id="rol-administrador" name="perfil" checked>
+                        <input class="role-control" type="radio" id="rol-recepcionista" name="perfil" >
+                        <input class="role-control" type="radio" id="rol-medico" name="perfil" >
+                        <input class="role-control" type="radio" id="rol-paciente" name="perfil" >
+                        <div class="static-role-options"><label for="rol-administrador">Administrador</label>
+                            <label for="rol-recepcionista">Recepcionista</label>
+                            <label for="rol-medico">Médico</label>
+                            <label for="rol-paciente">Paciente</label>
+                        </div>
+                        <div class="static-role-access">
+                            <article class="role-administrador">
+                                <form class="stack" action="panel/administrador.html" method="get" autocomplete="off" aria-describedby="datos-prueba">
+                                    <label class="field">
+                                        <span>Usuario o correo electrónico</span>
+                                        <input type="text" required spellcheck="false" autocapitalize="none">
+                                    </label>
+                                    <label class="field">
+                                        <span>Contraseña</span>
+                                        <input type="password" required>
+                                    </label>
+                                    <!-- Los campos sin nombre permiten practicar el acceso sin enviar los datos. -->
+                                    <button class="btn btn-primary" type="submit">Iniciar sesión</button>
+                                </form>
+                            </article>
+                            <article class="role-recepcionista">
+                                <form class="stack" action="panel/recepcionista.html" method="get" autocomplete="off" aria-describedby="datos-prueba">
+                                    <label class="field">
+                                        <span>Usuario o correo electrónico</span>
+                                        <input type="text" required spellcheck="false" autocapitalize="none">
+                                    </label>
+                                    <label class="field">
+                                        <span>Contraseña</span>
+                                        <input type="password" required>
+                                    </label>
+                                    <!-- Los campos sin nombre permiten practicar el acceso sin enviar los datos. -->
+                                    <button class="btn btn-primary" type="submit">Iniciar sesión</button>
+                                </form>
+                            </article>
+                            <article class="role-medico">
+                                <form class="stack" action="panel/medico.html" method="get" autocomplete="off" aria-describedby="datos-prueba">
+                                    <label class="field">
+                                        <span>Usuario o correo electrónico</span>
+                                        <input type="text" required spellcheck="false" autocapitalize="none">
+                                    </label>
+                                    <label class="field">
+                                        <span>Contraseña</span>
+                                        <input type="password" required>
+                                    </label>
+                                    <!-- Los campos sin nombre permiten practicar el acceso sin enviar los datos. -->
+                                    <button class="btn btn-primary" type="submit">Iniciar sesión</button>
+                                </form>
+                            </article>
+                            <article class="role-paciente">
+                                <form class="stack" action="panel/paciente.html" method="get" autocomplete="off" aria-describedby="datos-prueba">
+                                    <label class="field">
+                                        <span>Usuario o correo electrónico</span>
+                                        <input type="text" required spellcheck="false" autocapitalize="none">
+                                    </label>
+                                    <label class="field">
+                                        <span>Contraseña</span>
+                                        <input type="password" required>
+                                    </label>
+                                    <!-- Los campos sin nombre permiten practicar el acceso sin enviar los datos. -->
+                                    <button class="btn btn-primary" type="submit">Iniciar sesión</button>
+                                </form>
+                            </article>
+                        </div>
+                    </fieldset>
+                    <p class="auth-bottom">¿Primera vez en MEDICITAS? <a href="inicio/registro.html">Ver registro de paciente</a>
+                    </p>
+                    <details class="static-help" id="ayuda">
+                        <summary>¿Cómo funciona la demostración?</summary>
+                        <p>El formulario comprueba que hayas escrito en ambos campos y abre el panel del perfil elegido. Usa datos ficticios.</p>
+                    </details>
+                </div>
+                <footer class="auth-footer"><span>© 2026 MEDICITAS</span><span>Demostración interactiva</span>
+                </footer>
+            </main>
+        </div>
+    </body>
+</html>

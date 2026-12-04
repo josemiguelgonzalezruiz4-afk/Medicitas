@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#064f4b">
+        <title>Citas médicas · MEDICITAS</title>
+        <link rel="stylesheet" href="../recursos/base.css">
+        <link rel="stylesheet" href="../recursos/navegacion.css">
+        <link rel="stylesheet" href="../recursos/atencion.css">
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body class="app-body demo-body">
+        <a class="skip-link" href="#contenido">Saltar al contenido</a>
+        <div class="app-shell">
+            <aside class="sidebar">
+                <div class="sidebar-brand"><a class="brand" href="../panel/recepcionista.html" aria-label="MEDICITAS, inicio"><span class="brand-mark" aria-hidden="true"></span><span>MEDICITAS</span></a>
+                </div>
+                <nav class="navigation" aria-label="Gestión médica">
+                    <p class="navigation-title">GESTIÓN MÉDICA</p>
+                    <a href="../panel/recepcionista.html"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Panel principal</span></a>
+                    <a href="../pacientes/recepcionista.html"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.87M15.5 3.2a4 4 0 0 1 0 7.6"/><circle cx="9.5" cy="7" r="4"/></svg><span>Pacientes</span></a>
+                    <a href="../medicos/recepcionista.html"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8V5h6v3m-3 4v6m-3-3h6"/><rect x="3" y="8" width="18" height="13" rx="2"/></svg><span>Médicos</span></a>
+                    <a href="recepcionista.html" aria-current="page"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-14 5h3m4 0h3m-10 3h3"/></svg><span>Citas médicas</span></a>
+                </nav>
+                <div class="sidebar-space">
+                    <p class="navigation-title">ESPACIO DE TRABAJO</p>
+                    <strong>MEDICITAS</strong><small>Recepcionista</small>
+                </div>
+                <a class="sidebar-help" href="../index.html#ayuda">
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 1.5-2.9 2-2.9 3.4m0 3.1h.01"/></svg><span><strong>Centro de ayuda</strong><small>Guía de la demostración</small></span>
+                </a>
+                <div class="sidebar-account">
+                    <a class="sidebar-profile" href="../index.html#perfiles" title="Cambiar de perfil">
+                    <span class="avatar">DR</span><span><strong>Daniela Ríos</strong><small>Recepcionista</small></span>
+                    </a>
+                    <a class="icon-button" href="../index.html#perfiles" aria-label="Cambiar de perfil" title="Cambiar de perfil"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17l-5-5 5-5M5 12h13m-5-8h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/></svg></a>
+                </div>
+            </aside>
+            <div class="workspace">
+                <header class="topbar">
+                    <div class="topbar-name"><strong>MEDICITAS</strong><span>Atención que conecta</span>
+                    </div>
+                    <span class="badge static-preview-label">Datos de ejemplo</span>
+                    <details class="static-section-menu">
+                        <summary>Ir a una sección</summary>
+                        <dl>
+                            <dt>Recepcionista</dt>
+                            <dd><a href="../panel/recepcionista.html">Panel principal</a>
+                            </dd>
+                            <dd><a href="../pacientes/recepcionista.html">Pacientes</a>
+                            </dd>
+                            <dd><a href="../medicos/recepcionista.html">Médicos</a>
+                            </dd>
+                            <dd><a href="recepcionista.html" aria-current="page">Citas médicas</a>
+                            </dd>
+                            <dd class="mobile-profile-link"><a href="../index.html#perfiles">Cambiar de perfil</a>
+                            </dd>
+                        </dl>
+                    </details>
+                    <div class="topbar-meta">
+                        <a class="icon-button" href="../panel/recepcionista.html#recordatorios" aria-label="Ver recordatorios" title="Ver recordatorios"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 9a5 5 0 0 0-10 0c0 6-3 6-3 8h16c0-2-3-2-3-8m-7 11a2 2 0 0 0 4 0"/></svg></a>
+                        <time datetime="2026-12-02">2 de diciembre de 2026</time>
+                        <a class="topbar-mobile-profile" href="../index.html#perfiles" title="Cambiar de perfil" aria-label="Cambiar de perfil"><span class="avatar">DR</span></a>
+                    </div>
+                </header>
+                <main class="main-content" id="contenido">
+                    <header class="page-header">
+                        <div>
+                            <p class="kicker">Agenda y disponibilidad</p>
+                            <h1>Citas médicas</h1>
+                            <p class="page-subtitle">Consulta los turnos, los estados y el detalle de las citas.</p>
+                        </div>
+                        <a class="btn btn-primary" href="#agendar"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-14 5h3m4 0h3m-10 3h3"/></svg>Horarios de ejemplo</a>
+                    </header>
+                    <div class="care-layout">
+                        <section class="card care-list" id="agenda" aria-labelledby="agenda-titulo">
+                            <header class="section-head">
+                                <div>
+                                    <h2 id="agenda-titulo">Agenda del día</h2>
+                                    <p>Miércoles, 2 de diciembre de 2026</p>
+                                </div>
+                                <a class="btn btn-secondary btn-small" href="#agendar">Agendar nueva cita</a>
+                            </header>
+                            <nav class="care-tabs" aria-label="Ejemplos por estado">
+                                <a class="is-active" href="#agenda">Todas <span>5</span></a>
+                                <a href="#cita-valentina">Confirmadas <span>1</span></a>
+                                <a href="#cita-isabella">Por aprobar <span>2</span></a>
+                                <a href="#cita-andres">En consulta <span>1</span></a>
+                                <a href="#cita-mariana">Atendidas <span>1</span></a>
+                            </nav>
+                            <div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de citas de ejemplo">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Hora</th>
+                                            <th scope="col">Paciente y motivo</th>
+                                            <th scope="col">Médico</th>
+                                            <th scope="col">Estado</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr id="cita-valentina">
+                                            <td class="care-time"><strong>09:00</strong><small>30 min</small>
+                                            </td>
+                                            <td><strong>Valentina Rojas</strong><small>Consulta general</small>
+                                            </td>
+                                            <td><strong>Dra. Camila Torres</strong><small>Medicina general</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge badge--confirmed">Confirmada</span>
+                                                <details class="care-cancel">
+                                                    <summary class="text-link">Ver detalle<span class="visually-hidden"> de Valentina Rojas</span>
+                                                    </summary>
+                                                    <small>Consultorio 101.</small><small><a class="text-link" href="#registrar-llegada">Ver registro de llegada</a></small>
+                                                </details>
+                                            </td>
+                                        </tr>
+                                        <tr id="cita-andres">
+                                            <td class="care-time"><strong>09:30</strong><small>30 min</small>
+                                            </td>
+                                            <td><strong>Andrés López</strong><small>Control odontológico</small>
+                                            </td>
+                                            <td><strong>Dr. Javier Ruiz</strong><small>Odontología</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge badge--in_progress">En consulta</span>
+                                                <details class="care-cancel">
+                                                    <summary class="text-link">Ver detalle<span class="visually-hidden"> de Andrés López</span>
+                                                    </summary>
+                                                    <small>Consultorio 202.</small><small>El paciente ya está en consulta.</small>
+                                                </details>
+                                            </td>
+                                        </tr>
+                                        <tr id="cita-isabella">
+                                            <td class="care-time"><strong>10:00</strong><small>30 min</small>
+                                            </td>
+                                            <td><strong>Isabella Gómez</strong><small>Consulta de psicología</small>
+                                            </td>
+                                            <td><strong>Dra. Sofía Castro</strong><small>Psicología</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge badge--pending">Pendiente</span>
+                                                <details class="care-cancel">
+                                                    <summary class="text-link">Ver detalle<span class="visually-hidden"> de Isabella Gómez</span>
+                                                    </summary>
+                                                    <small>Consultorio 104.</small><small><a class="text-link" href="#gestion-recepcion">Ver opciones de revisión</a></small>
+                                                </details>
+                                            </td>
+                                        </tr>
+                                        <tr id="cita-mariana">
+                                            <td class="care-time"><strong>10:30</strong><small>30 min</small>
+                                            </td>
+                                            <td><strong>Mariana Pérez</strong><small>Valoración general</small>
+                                            </td>
+                                            <td><strong>Dra. Camila Torres</strong><small>Medicina general</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge badge--completed">Atendida</span>
+                                                <details class="care-cancel">
+                                                    <summary class="text-link">Ver detalle<span class="visually-hidden"> de Mariana Pérez</span>
+                                                    </summary>
+                                                    <small>Consultorio 101.</small><small>La atención ya fue registrada.</small>
+                                                </details>
+                                            </td>
+                                        </tr>
+                                        <tr id="cita-natalia">
+                                            <td class="care-time"><strong>11:00</strong><small>30 min</small>
+                                            </td>
+                                            <td><strong>Natalia Mesa</strong><small>Control de seguimiento</small>
+                                            </td>
+                                            <td><strong>Dr. David Vargas</strong><small>Ginecología</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge badge--pending">Pendiente</span>
+                                                <details class="care-cancel">
+                                                    <summary class="text-link">Ver detalle<span class="visually-hidden"> de Natalia Mesa</span>
+                                                    </summary>
+                                                    <small>Consultorio 305.</small><small><a class="text-link" href="#gestion-recepcion">Ver un ejemplo de revisión</a></small>
+                                                </details>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="section-head care-pagination">
+                                <p class="text-muted">5 citas de ejemplo</p>
+                            </div>
+                            <section class="stack" id="gestion-recepcion" aria-labelledby="gestion-recepcion-titulo">
+                                <h3 id="gestion-recepcion-titulo">Revisar una solicitud</h3>
+                                <p class="text-muted">Consulta de psicología de Isabella Gómez, pendiente de aprobación. Estos pasos representan cambios de estado de ejemplo.</p>
+                                <details class="record-entry" name="gestion-recepcion">
+                                    <summary>Aprobar la cita</summary>
+                                    <p>Al aprobar la solicitud, el estado pasaría a <span class="badge badge--confirmed">Confirmada</span>.</p>
+                                </details>
+                                <details class="record-entry" name="gestion-recepcion">
+                                    <summary>Reprogramar la cita</summary>
+                                    <div class="form-grid">
+                                        <label class="field"><span>Nueva fecha</span><input type="date" value="2026-12-04"></label>
+                                        <label class="field"><span>Nueva hora</span><input type="time" value="10:30" step="1800"></label>
+                                    </div>
+                                    <p class="text-muted">Recepción revisa la disponibilidad del profesional antes de confirmar el cambio.</p>
+                                </details>
+                                <details class="record-entry" name="gestion-recepcion">
+                                    <summary>Cancelar la cita</summary>
+                                    <p>El estado pasaría a <span class="badge badge--cancelled">Cancelada</span> y el horario quedaría libre.</p>
+                                </details>
+                            </section>
+                            <section class="stack" id="registrar-llegada" aria-labelledby="registrar-llegada-titulo">
+                                <h3 id="registrar-llegada-titulo">Registrar una llegada</h3>
+                                <p class="text-muted">Valentina Rojas · Consulta general · Consultorio 101.</p>
+                                <details class="record-entry">
+                                    <summary>Ver ejemplo de llegada</summary>
+                                    <p>Una vez registrada la llegada, la cita pasa de <span class="badge badge--confirmed">Confirmada</span> a <span class="badge badge--in_progress">En consulta</span>.</p>
+                                </details>
+                            </section>
+                        </section>
+                        <aside class="stack">
+                            <section class="card care-form stack" id="agendar">
+                                <div>
+                                    <h2>Agendar nueva cita</h2>
+                                    <p class="text-muted">Explora el formulario con datos de ejemplo.</p>
+                                </div>
+                                <label class="field"><span>Paciente</span>
+                                <select><option>Valentina Rojas</option><option>Andrés López</option><option>Isabella Gómez</option><option>Mariana Pérez</option><option>Natalia Mesa</option></select>
+                                </label>
+                                <label class="field"><span>Especialidad y profesional</span>
+                                <select>
+                                <optgroup label="Medicina general"><option>Dra. Camila Torres</option><option>Dra. Elena Morales</option></optgroup>
+                                <optgroup label="Odontología"><option>Dr. Javier Ruiz</option><option>Dra. Paula Ramírez</option></optgroup>
+                                <optgroup label="Psicología"><option>Dra. Sofía Castro</option></optgroup>
+                                <optgroup label="Ginecología"><option>Dr. David Vargas</option></optgroup>
+                                </select>
+                                </label>
+                                <label class="field"><span>Fecha de ejemplo</span><input type="date" value="2026-12-04"></label>
+                                <fieldset class="care-slots">
+                                    <legend>Horarios de ejemplo</legend>
+                                    <p class="text-muted">Franjas ilustrativas de 30 minutos.</p>
+                                    <div class="slots">
+                                        <label><input type="radio" name="hora" value="0800">08:00</label>
+                                        <label><input type="radio" name="hora" value="0830">08:30</label>
+                                        <label><input type="radio" name="hora" value="0900" checked>09:00</label>
+                                        <label><input type="radio" name="hora" value="0930">09:30</label>
+                                        <label><input type="radio" name="hora" value="1000">10:00</label>
+                                        <label><input type="radio" name="hora" value="1030">10:30</label>
+                                    </div>
+                                </fieldset>
+                                <label class="field"><span>Motivo de la consulta</span><textarea rows="2" placeholder="Escribe un motivo ficticio"></textarea></label>
+                                <details class="care-cancel">
+                                    <summary class="btn btn-primary">Ver ejemplo de solicitud</summary>
+                                    <p class="alert care-example-result"><span class="badge badge--pending">Pendiente</span> La cita aparecería en la lista para la revisión de recepción. Los datos ingresados pertenecen a la demostración.</p>
+                                </details>
+                            </section>
+                        </aside>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,143 @@
+/* Tablas, fichas y formularios de los directorios. */
+
+.registry-split {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.registry-split {
+    grid-template-columns: minmax(0, 1.72fr) minmax(300px, 1fr);
+    align-items: start;
+}
+
+.registry-split.registry-full {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.registry-detail {
+    scroll-margin-top: 1rem;
+}
+
+.registry-list .table-wrap {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.registry-list table {
+    min-width: 430px;
+}
+
+.registry-list th {
+    background: var(--canvas);
+}
+
+.registry-list td {
+    overflow-wrap: anywhere;
+}
+
+.registry-list .selected-row {
+    background: var(--brand-soft);
+}
+
+.registry-list .selected-row td:first-child {
+    border-left: 3px solid var(--brand);
+}
+
+.registry-list .text-muted, .registry-pagination {
+    font-size: .85rem;
+}
+
+.registry-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .6rem 1rem;
+    flex-wrap: wrap;
+    margin-top: .85rem;
+}
+
+.registry-extra {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: .62rem .75rem;
+}
+
+.registry-extra summary {
+    cursor: pointer;
+    font-size: .9rem;
+    font-weight: 640;
+}
+
+.registry-extra > .stack {
+    gap: .75rem;
+    margin-top: .72rem;
+}
+
+.registry-extra p {
+    font-size: .87rem;
+}
+
+.registry-data {
+    margin: 0 0 .85rem;
+}
+
+.registry-data {
+    display: grid;
+    gap: .8rem 1.25rem;
+}
+
+.registry-data-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.registry-data dt {
+    color: var(--muted);
+    font-size: .87rem;
+}
+
+.registry-data dd {
+    margin: .09rem 0 0;
+    font-weight: 620;
+    overflow-wrap: anywhere;
+}
+
+.registry-overline {
+    display: block;
+    margin-bottom: .12rem;
+    font-size: .74rem;
+    font-weight: 740;
+    letter-spacing: .045em;
+    text-transform: uppercase;
+    color: var(--brand-hover);
+}
+
+.registry-cell-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.registry-editor {
+    max-width: 850px;
+}
+
+.badge-green { background: #e0f4eb; color: #17654d; }
+.badge-blue { background: #eaf0fc; color: #394c87; }
+.badge-neutral { background: #edf1f0; color: #4b625d; }
+
+.text-link {
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    text-decoration-color: #48998a85;
+}
+
+@media (max-width: 1075px) {
+    .registry-split { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 580px) {
+    .registry-data-grid { grid-template-columns: minmax(0, 1fr); }
+}

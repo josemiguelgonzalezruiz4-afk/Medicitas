@@ -1,0 +1,364 @@
+/* Menú lateral, barra superior y distribución del área principal. */
+
+.app-shell {
+    --sidebar-width: 228px;
+    display: grid;
+    min-height: 100dvh;
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    align-self: start;
+    overflow-y: auto;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    padding: 1.4rem .95rem .85rem;
+}
+.sidebar-brand {
+    padding: .1rem .6rem 1.65rem;
+}
+.navigation {
+    display: grid;
+    gap: .23rem;
+}
+.navigation-title {
+    color: var(--muted);
+    font-size: .67rem;
+    font-weight: 740;
+    letter-spacing: .085em;
+    margin: 0 .67rem .48rem;
+}
+.navigation a {
+    display: flex;
+    min-height: 41px;
+    align-items: center;
+    gap: .72rem;
+    padding: .5rem .7rem;
+    color: var(--muted);
+    border-radius: 8px;
+    font-size: .89rem;
+    font-weight: 540;
+}
+.navigation a .icon {
+    width: 18px;
+    height: 18px;
+}
+.navigation a:hover {
+    background: var(--brand-soft);
+    color: var(--brand-dark);
+}
+.navigation a[aria-current=page] {
+    color: var(--brand-dark);
+    background: var(--brand-light);
+    font-weight: 710;
+}
+.sidebar-space {
+    display: grid;
+    padding: 1.1rem .65rem;
+    margin: 1.35rem 0 .75rem;
+    border-top: 1px solid var(--border);
+    gap: .16rem;
+}
+.sidebar-space .navigation-title {
+    margin: 0 0 .3rem;
+}
+.sidebar-space strong {
+    font-size: .89rem;
+}
+.sidebar-space small {
+    color: var(--muted);
+}
+.sidebar-help {
+    margin-top: auto;
+    background: var(--canvas);
+    padding: .8rem .72rem;
+    display: flex;
+    align-items: flex-start;
+    gap: .55rem;
+    border-radius: 9px;
+}
+.sidebar-help strong, .sidebar-help small, .sidebar-profile strong, .sidebar-profile small {
+    display: block;
+}
+.sidebar-help strong {
+    font-size: .81rem;
+    color: var(--text);
+}
+.sidebar-help small {
+    font-size: .75rem;
+    margin-top: .12rem;
+}
+.sidebar-help .icon {
+    width: 17px;
+    height: 17px;
+}
+.sidebar-account {
+    display: flex;
+    gap: .25rem;
+    justify-content: space-between;
+    align-items: center;
+    padding: .9rem 0 0 .2rem;
+    margin-top: .9rem;
+    border-top: 1px solid var(--border);
+}
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: .48rem;
+    min-width: 0;
+    color: var(--text);
+}
+.sidebar-profile span:nth-child(2) {
+    min-width: 0;
+}
+.sidebar-profile strong {
+    font-size: .78rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.sidebar-profile small {
+    font-size: .72rem;
+    color: var(--muted);
+}
+.avatar {
+    display: inline-grid;
+    place-items: center;
+    align-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: var(--brand-light);
+    color: var(--brand-dark);
+    font-size: .77rem;
+    font-weight: 750;
+    flex: none;
+}
+.icon-button {
+    display: inline-grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    background: transparent;
+    border: 0;
+    border-radius: 7px;
+    color: var(--muted);
+    position: relative;
+    flex: none;
+}
+.icon-button:hover {
+    background: var(--brand-light);
+    color: var(--brand-dark);
+}
+.workspace {
+    min-width: 0;
+}
+.topbar {
+    display: flex;
+    min-height: 68px;
+    align-items: center;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: .65rem clamp(1rem, 2.5vw, 2rem);
+    gap: 1.4rem;
+}
+.topbar-name {
+    display: grid;
+    margin-right: auto;
+    font-size: .96rem;
+}
+.topbar-name span {
+    color: var(--muted);
+    font-size: .73rem;
+    white-space: nowrap;
+}
+
+.topbar-meta {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+}
+.topbar-meta time {
+    padding-left: .9rem;
+    border-left: 1px solid var(--border);
+    white-space: nowrap;
+    color: var(--muted);
+    font-size: .79rem;
+}
+.topbar-mobile-profile {
+    display: none;
+}
+.main-content {
+    padding: 1.55rem clamp(1rem, 2.5vw, 2rem) 2.5rem;
+    max-width: 1540px;
+    margin-inline: auto;
+}
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.4rem;
+}
+
+.page-subtitle {
+    margin-top: .37rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.static-section-menu {
+    color: var(--muted);
+}
+.static-section-menu summary {
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: .82rem;
+    font-weight: 650;
+    padding: .35rem .6rem;
+}
+.static-section-menu[open] {
+    position: relative;
+}
+.static-section-menu dl {
+    position: absolute;
+    z-index: 3;
+    top: calc(100% + 2px);
+    right: 0;
+    min-width: 165px;
+    margin: 0;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: .6rem .75rem;
+    box-shadow: 0 8px 28px #143c3824;
+}
+.static-section-menu dt {
+    font-size: .76rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: .26rem;
+}
+.static-section-menu dd {
+    margin: .35rem 0 0;
+    font-weight: 600;
+}
+.static-section-menu .mobile-profile-link {
+    display: none;
+}
+
+.topbar .static-preview-label {
+    margin-left: auto;
+}
+
+@media (max-width: 1130px) {
+    .app-shell {
+        --sidebar-width: 197px;
+    }
+}
+
+@media (max-width: 930px) {
+    .topbar {
+        gap: .65rem;
+    }
+    .topbar-meta {
+        gap: .45rem;
+    }
+    .topbar-meta time {
+        padding-left: .45rem;
+    }
+}
+
+@media (max-width: 770px) {
+    .app-shell {
+        display: block;
+    }
+    .sidebar {
+        position: static;
+        display: block;
+        overflow: visible;
+        height: auto;
+        border-right: 0;
+        padding: .7rem 1rem .45rem;
+    }
+    .sidebar-brand {
+        padding: 0 0 .6rem;
+    }
+    .sidebar-brand .brand {
+        font-size: 1.37rem;
+    }
+    .sidebar-brand .brand-mark {
+        width: 28px;
+        height: 28px;
+    }
+    .sidebar-space, .sidebar-help, .sidebar-account, .navigation-title, .topbar-name {
+        display: none;
+    }
+    .navigation {
+        grid-template-columns: repeat(auto-fit,minmax(110px,1fr));
+        padding: .16rem 0 .26rem;
+        gap: .27rem;
+    }
+    .navigation a {
+        min-width: 0;
+        min-height: 37px;
+        font-size: .8rem;
+        gap: .35rem;
+        padding: .35rem .45rem;
+    }
+    .navigation a .icon {
+        width: 15px;
+        height: 15px;
+    }
+    .topbar {
+        min-height: 53px;
+        padding: .35rem .93rem;
+    }
+    .topbar-mobile-profile {
+        display: inline-block;
+    }
+    .topbar-meta time {
+        display: none;
+    }
+    .main-content {
+        padding-top: 1.1rem;
+    }
+    .topbar .static-preview-label {
+        margin-left: 0;
+        margin-right: auto;
+    }
+    .static-section-menu .mobile-profile-link {
+        display: block;
+    }
+}
+
+@media (max-width: 440px) {
+    .navigation {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+    .navigation a {
+        line-height: 1.22;
+        padding: .32rem .26rem;
+    }
+    .topbar-meta {
+        gap: .1rem;
+    }
+    .topbar-meta .avatar, .topbar-meta .icon-button {
+        width: 30px;
+        height: 34px;
+    }
+}
+
+@media print {
+    .sidebar, .topbar, .page-header .btn, .filters, .skip-link {
+        display: none !important;
+    }
+
+    .app-shell {
+        display: block;
+    }
+}

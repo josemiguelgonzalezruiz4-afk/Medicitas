@@ -1,0 +1,58 @@
+/* Agenda, selección de horarios y ejemplos de gestión de citas. */
+
+.slots {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: .35rem;
+}
+.slots label {
+    display: inline-flex;
+    gap: .3rem;
+    align-items: center;
+    padding: .36rem .5rem;
+    border: 1px solid var(--strong-border);
+    border-radius: 7px;
+    font-size: .84rem;
+}
+.slots label:has(input:checked) {
+    border-color: var(--brand);
+    background: var(--brand-light);
+}
+
+.care-pagination {
+    margin: .65rem 0 0;
+    padding-top: .45rem;
+    border-top: 1px solid var(--border);
+}
+.care-cancel summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.care-list > .stack + .stack {
+    margin-top: 1.1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+.care-list .record-entry > summary {
+    cursor: pointer;
+    font-weight: 650;
+}
+
+.care-list .record-entry > summary + p,
+.care-list .record-entry > summary + label,
+.care-list .record-entry > summary + .care-details,
+.care-list .record-entry > .form-grid {
+    margin-block: .5rem;
+}
+
+.care-slots > p {
+    margin: 0 0 .45rem;
+    font-size: .83rem;
+}
+
+.care-example-result {
+    margin-top: .7rem;
+}
