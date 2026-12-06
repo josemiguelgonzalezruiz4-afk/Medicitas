@@ -1,0 +1,106 @@
+/* Controles de la agenda */
+.filtros-agenda {
+    min-width: 0;
+    margin: 1rem 0 .45rem;
+    padding: 0;
+    border: 0;
+}
+
+.filtros-agenda legend {
+    margin-bottom: .4rem;
+    padding: 0;
+    font-weight: 700;
+}
+
+.opciones-agenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+
+.opcion-agenda {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .35rem .55rem;
+    border: 1px solid var(--borde);
+    border-radius: .45rem;
+    cursor: pointer;
+}
+
+.opcion-agenda input {
+    flex: 0 0 auto;
+    width: 1rem;
+    height: 1rem;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--verde);
+    cursor: pointer;
+}
+
+.opcion-agenda:has(input:checked) {
+    border-color: var(--verde);
+    background: var(--verde-claro);
+    color: var(--verde-oscuro);
+}
+
+.ayuda-agenda, .detalle-cita p {
+    font-size: .88rem;
+}
+
+.detalle-cita p {
+    max-width: 28ch;
+}
+
+.confirmacion-agenda {
+    margin-top: .8rem;
+    padding: .75rem;
+    border: 1px solid var(--borde);
+    border-radius: .55rem;
+    background: var(--fondo);
+}
+
+.confirmacion-agenda h3 {
+    font-size: .92rem;
+}
+
+.confirmacion-agenda .opcion-agenda {
+    margin-top: .5rem;
+}
+
+.confirmacion-agenda [role="status"] {
+    margin-top: .35rem;
+    font-size: .88rem;
+}
+
+/* El filtro toma en cuenta el estado de la cita de Isabella. */
+.agenda:has(#filtro-confirmadas:checked) .cita-atendida,
+.agenda:has(#filtro-confirmadas:checked):not(:has(#confirmar-isabella:checked)) .cita-pendiente,
+.agenda:has(#filtro-atendidas:checked) :is(.cita-confirmada, .cita-pendiente),
+.agenda:has(#filtro-pendientes:checked) :is(.cita-confirmada, .cita-atendida),
+.agenda:has(#filtro-pendientes:checked):has(#confirmar-isabella:checked) .cita-pendiente {
+    display: none;
+}
+
+.sin-pendientes, .panel .despues-confirmar {
+    display: none;
+}
+
+.agenda:has(#filtro-pendientes:checked):has(#confirmar-isabella:checked) .sin-pendientes {
+    display: block;
+    margin-top: .6rem;
+}
+
+/* La confirmación de ejemplo cambia la etiqueta y el reporte. */
+.panel:has(#confirmar-isabella:checked) .antes-confirmar {
+    display: none;
+}
+
+.panel:has(#confirmar-isabella:checked) .despues-confirmar {
+    display: block;
+}
+
+.panel:has(#confirmar-isabella:checked) .estado.despues-confirmar {
+    display: inline-block;
+}

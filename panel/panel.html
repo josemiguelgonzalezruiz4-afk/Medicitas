@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>MEDICITAS | Panel</title>
     <link rel="stylesheet" href="../recursos/estilos.css">
+    <link rel="stylesheet" href="interacciones.css">
 </head>
 <body>
     <header class="barra">
@@ -36,7 +37,31 @@
                 </div>
                 <a class="boton" href="../citas/solicitar.html">Solicitar cita</a>
             </div>
-            <div class="tabla" role="region" aria-labelledby="titulo-citas" tabindex="0">
+
+            <fieldset class="filtros-agenda">
+                <legend>Filtrar por estado</legend>
+                <div class="opciones-agenda">
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-todas" name="filtro-agenda" checked>
+                        Todas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-confirmadas" name="filtro-agenda">
+                        Confirmadas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-atendidas" name="filtro-agenda">
+                        Atendidas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-pendientes" name="filtro-agenda">
+                        Pendientes
+                    </label>
+                </div>
+            </fieldset>
+
+            <p class="ayuda-agenda" id="ayuda-agenda">Selecciona el nombre de un paciente para ver el detalle de su cita.</p>
+            <div class="tabla" role="region" aria-labelledby="titulo-citas" aria-describedby="ayuda-agenda" tabindex="0">
                 <table>
                     <thead>
                         <tr>
@@ -47,27 +72,58 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
+                        <tr class="cita-confirmada">
                             <td>09:00</td>
-                            <td>Valentina Rojas</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Valentina Rojas</summary>
+                                    <p>Consulta de medicina general · Consultorio 101.</p>
+                                </details>
+                            </td>
                             <td>Camila Torres</td>
                             <td><span class="estado">Confirmada</span></td>
                         </tr>
-                        <tr>
+                        <tr class="cita-atendida">
                             <td>09:30</td>
-                            <td>Andrés López</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Andrés López</summary>
+                                    <p>Control odontológico · Consultorio 202.</p>
+                                </details>
+                            </td>
                             <td>Javier Ruiz</td>
                             <td><span class="estado">Atendida</span></td>
                         </tr>
-                        <tr>
+                        <tr class="cita-pendiente">
                             <td>10:00</td>
-                            <td>Isabella Gómez</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Isabella Gómez</summary>
+                                    <p>Consulta de psicología · Consultorio 104.</p>
+                                </details>
+                            </td>
                             <td>Sofía Castro</td>
-                            <td><span class="estado pendiente">Pendiente</span></td>
+                            <td>
+                                <span class="estado pendiente antes-confirmar">Pendiente</span>
+                                <span class="estado despues-confirmar">Confirmada</span>
+                            </td>
                         </tr>
                     </tbody>
                 </table>
             </div>
+            <p class="sin-pendientes">No hay citas pendientes. Selecciona «Todas» para ver la agenda completa.</p>
+
+            <section class="confirmacion-agenda" aria-labelledby="titulo-confirmacion">
+                <h3 id="titulo-confirmacion">CONFIRMACIÓN DE EJEMPLO</h3>
+                <label class="opcion-agenda">
+                    <input type="checkbox" id="confirmar-isabella">
+                    Confirmar la cita de Isabella Gómez
+                </label>
+                <div role="status">
+                    <p class="antes-confirmar">Marca la casilla para actualizar el estado y el reporte.</p>
+                    <p class="despues-confirmar">La cita aparece confirmada. Desmarca la casilla para volver a Pendiente.</p>
+                </div>
+            </section>
         </section>
 
         <section class="seccion" id="especialidades" aria-labelledby="titulo-especialidades">
@@ -106,7 +162,8 @@
             </section>
             <section class="tarjeta" id="reporte">
                 <h2>REPORTE DEL DÍA</h2>
-                <p>3 citas en total. Una confirmada, una atendida y una pendiente.</p>
+                <p class="antes-confirmar">3 citas en total. Una confirmada, una atendida y una pendiente.</p>
+                <p class="despues-confirmar">3 citas en total. Dos confirmadas, una atendida y ninguna pendiente.</p>
             </section>
         </div>
     </main>
