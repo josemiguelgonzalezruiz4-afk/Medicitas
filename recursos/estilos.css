@@ -334,3 +334,48 @@ details p {
         grid-template-columns: 1fr;
     }
 }
+
+/* Enlaces entre apartados */
+.enlaces a {
+    padding: .25rem .45rem;
+    border-radius: .4rem;
+}
+
+.enlaces a[aria-current] {
+    background: var(--verde-claro);
+    color: var(--verde-oscuro);
+}
+
+.accesos-panel {
+    margin-top: .8rem;
+}
+
+.enlace-apartado {
+    display: block;
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.enlace-apartado:hover {
+    border-color: var(--verde);
+    background: var(--verde-claro);
+}
+
+.enlace-apartado p {
+    color: var(--texto-suave);
+}
+
+.volver-agenda {
+    margin-top: .8rem;
+}
+
+.tarjeta p + p {
+    margin-top: .5rem;
+}
+
+@media (max-width: 700px) {
+    .barra .contenedor {
+        flex-wrap: wrap;
+    }
+
+}

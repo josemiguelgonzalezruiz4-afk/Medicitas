@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Historia clínica</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html">Panel</a>
+                <a href="../citas/agenda.html">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html" aria-current="page">Historia clínica</a>
+                <a href="../reportes/reportes.html">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
+                <a href="../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>HISTORIA CLÍNICA</h1>
+        <p class="introduccion">Ejemplo de un registro ligado a una cita atendida.</p>
+
+        <section class="tarjeta" id="atencion-andres" aria-labelledby="titulo-atencion">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2 id="titulo-atencion">ATENCIÓN DE ANDRÉS LÓPEZ</h2>
+                    <p>Control odontológico con Javier Ruiz · <time datetime="2026-12-02T09:30">2 de diciembre de 2026, 09:30</time></p>
+                </div>
+                <span class="estado">Atendida</span>
+            </div>
+
+            <div class="resumen">
+                <section class="tarjeta">
+                    <h3>MOTIVO</h3>
+                    <p>Control odontológico programado.</p>
+                </section>
+                <section class="tarjeta">
+                    <h3>OBSERVACIÓN</h3>
+                    <p>La atención se registró en el consultorio 202.</p>
+                </section>
+                <section class="tarjeta">
+                    <h3>SEGUIMIENTO</h3>
+                    <p>No hay una nueva cita registrada en la agenda de ejemplo.</p>
+                </section>
+            </div>
+        </section>
+
+        <nav class="enlaces seccion" aria-label="Enlaces de la atención">
+            <a href="../pacientes/pacientes.html#pac-andres">Consultar ficha del paciente</a>
+            <a href="../citas/agenda.html#agenda">Consultar agenda</a>
+        </nav>
+    </main>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Agenda de citas</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+    <link rel="stylesheet" href="interacciones.css">
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html">Panel</a>
+                <a href="../citas/agenda.html" aria-current="page">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html">Historia clínica</a>
+                <a href="../reportes/reportes.html">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
+                <a href="../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>AGENDA DE CITAS</h1>
+        <p class="introduccion">Filtra las citas, consulta sus detalles y prueba una confirmación. Los cambios son de demostración.</p>
+
+        <aside class="tarjeta aviso-solicitud" id="solicitud" tabindex="-1" aria-labelledby="titulo-solicitud">
+            <h2 id="titulo-solicitud">SOLICITUD DE EJEMPLO</h2>
+            <p>Una solicitud quedaría pendiente hasta que recepción confirme el horario. Esta prueba no agrega citas a la agenda.</p>
+        </aside>
+
+        <section class="tarjeta agenda" id="agenda" aria-labelledby="titulo-citas">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2 id="titulo-citas">CITAS DEL DÍA</h2>
+                    <p><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
+                </div>
+                <a class="boton" href="solicitar.html">Solicitar cita</a>
+            </div>
+
+            <fieldset class="filtros-agenda">
+                <legend>Filtrar por estado</legend>
+                <div class="opciones-agenda">
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-todas" name="filtro-agenda" checked>
+                        Todas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-confirmadas" name="filtro-agenda">
+                        Confirmadas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-atendidas" name="filtro-agenda">
+                        Atendidas
+                    </label>
+                    <label class="opcion-agenda">
+                        <input type="radio" id="filtro-pendientes" name="filtro-agenda">
+                        Pendientes
+                    </label>
+                </div>
+            </fieldset>
+
+            <p class="ayuda-agenda" id="ayuda-agenda">Selecciona el nombre de un paciente para ver el detalle de su cita.</p>
+            <div class="tabla" role="region" aria-labelledby="titulo-citas" aria-describedby="ayuda-agenda" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Hora</th>
+                            <th scope="col">Paciente</th>
+                            <th scope="col">Profesional</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="cita-confirmada">
+                            <td>09:00</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Valentina Rojas</summary>
+                                    <p>Consulta de medicina general · Consultorio 101.</p>
+                                </details>
+                            </td>
+                            <td>Camila Torres</td>
+                            <td><span class="estado">Confirmada</span></td>
+                        </tr>
+                        <tr class="cita-atendida">
+                            <td>09:30</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Andrés López</summary>
+                                    <p>Control odontológico · Consultorio 202.</p>
+                                </details>
+                            </td>
+                            <td>Javier Ruiz</td>
+                            <td><span class="estado">Atendida</span></td>
+                        </tr>
+                        <tr class="cita-pendiente">
+                            <td>10:00</td>
+                            <td>
+                                <details class="detalle-cita">
+                                    <summary>Isabella Gómez</summary>
+                                    <p>Consulta de psicología · Consultorio 104.</p>
+                                </details>
+                            </td>
+                            <td>Sofía Castro</td>
+                            <td>
+                                <span class="estado pendiente antes-confirmar">Pendiente</span>
+                                <span class="estado despues-confirmar">Confirmada</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="sin-pendientes">No hay citas pendientes. Selecciona «Todas» para ver la agenda completa.</p>
+
+            <section class="confirmacion-agenda" aria-labelledby="titulo-confirmacion">
+                <h3 id="titulo-confirmacion">CONFIRMACIÓN DE EJEMPLO</h3>
+                <label class="opcion-agenda">
+                    <input type="checkbox" id="confirmar-isabella">
+                    Confirmar la cita de Isabella Gómez
+                </label>
+                <div role="status">
+                    <p class="antes-confirmar">Marca la casilla para probar el cambio de estado.</p>
+                    <p class="despues-confirmar">La cita aparece confirmada. Desmarca la casilla para volver a Pendiente.</p>
+                </div>
+                <p class="antes-confirmar"><a href="../reportes/reportes.html#reporte-base">Ver reporte del día</a></p>
+                <p class="despues-confirmar"><a href="../reportes/reportes.html#confirmada">Ver reporte con la cita confirmada</a></p>
+            </section>
+        </section>
+    </main>
+</body>
+</html>

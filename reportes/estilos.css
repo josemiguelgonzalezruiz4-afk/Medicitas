@@ -1,0 +1,21 @@
+.reporte-vistas {
+    margin-top: 1rem;
+}
+
+.reporte-confirmado {
+    display: none;
+}
+
+.reporte-confirmado:target {
+    display: block;
+}
+
+.reporte-confirmado:target ~ .reporte-base {
+    display: none;
+}
+
+.reporte-cifras p {
+    color: var(--verde-oscuro);
+    font-size: 1.6rem;
+    font-weight: 700;
+}

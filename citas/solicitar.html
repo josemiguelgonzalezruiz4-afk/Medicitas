@@ -8,12 +8,19 @@
 </head>
 <body>
     <header class="barra">
-        <nav class="contenedor" aria-label="Navegación de solicitud">
-            <a class="marca" href="../index.html">
-                <span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS
-            </a>
-            <a href="../panel/panel.html#agenda">Volver a la agenda</a>
-        </nav>
+        <div class="contenedor">
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html">Panel</a>
+                <a href="../citas/agenda.html" aria-current="location">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html">Historia clínica</a>
+                <a href="../reportes/reportes.html">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
+                <a href="../index.html">Inicio</a>
+            </nav>
+        </div>
     </header>
 
     <main class="contenedor panel">
@@ -24,7 +31,7 @@
             <section class="tarjeta">
                 <h2>DATOS DE LA CITA</h2>
                 <!-- Los campos sin name permiten validar el ejemplo sin enviar sus valores. -->
-                <form action="../panel/panel.html#solicitud" method="get" autocomplete="off" aria-describedby="ayuda-solicitud">
+                <form action="agenda.html#solicitud" method="get" autocomplete="off" aria-describedby="ayuda-solicitud">
                     <label for="especialidad">Especialidad</label>
                     <select id="especialidad" required>
                         <option value="" selected disabled>Selecciona una especialidad</option>
@@ -47,6 +54,7 @@
 
                     <button class="boton" type="submit">Ver ejemplo de solicitud</button>
                 </form>
+                <p class="volver-agenda"><a href="agenda.html#agenda">Volver a la agenda</a></p>
             </section>
 
             <section class="tarjeta">

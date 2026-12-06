@@ -3,18 +3,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MEDICITAS | Panel</title>
+    <title>MEDICITAS | Panel principal</title>
     <link rel="stylesheet" href="../recursos/estilos.css">
-    <link rel="stylesheet" href="interacciones.css">
 </head>
 <body>
     <header class="barra">
         <div class="contenedor">
-            <a class="marca" href="../index.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
-            <nav class="enlaces" aria-label="Menú del panel">
-                <a href="#agenda">Agenda</a>
-                <a href="#especialidades">Especialidades</a>
-                <a href="#reporte">Reporte</a>
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html" aria-current="page">Panel</a>
+                <a href="../citas/agenda.html">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html">Historia clínica</a>
+                <a href="../reportes/reportes.html">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
                 <a href="../index.html">Inicio</a>
             </nav>
         </div>
@@ -22,150 +25,39 @@
 
     <main class="contenedor panel">
         <h1>PANEL PRINCIPAL</h1>
-        <p class="introduccion">Ejemplo de una jornada con datos ficticios.</p>
+        <p class="introduccion">Selecciona un apartado para recorrer el boceto con datos de ejemplo.</p>
 
-        <aside class="tarjeta aviso-solicitud" id="solicitud" tabindex="-1" aria-labelledby="titulo-solicitud">
-            <h2 id="titulo-solicitud">SOLICITUD DE EJEMPLO</h2>
-            <p>Una solicitud quedaría pendiente hasta que recepción confirme el horario. Esta prueba no agrega citas a la agenda.</p>
-        </aside>
-
-        <section class="tarjeta agenda" id="agenda" aria-labelledby="titulo-citas">
-            <div class="cabecera-seccion">
-                <div>
-                    <h2 id="titulo-citas">CITAS MÉDICAS</h2>
-                    <p><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
-                </div>
-                <a class="boton" href="../citas/solicitar.html">Solicitar cita</a>
-            </div>
-
-            <fieldset class="filtros-agenda">
-                <legend>Filtrar por estado</legend>
-                <div class="opciones-agenda">
-                    <label class="opcion-agenda">
-                        <input type="radio" id="filtro-todas" name="filtro-agenda" checked>
-                        Todas
-                    </label>
-                    <label class="opcion-agenda">
-                        <input type="radio" id="filtro-confirmadas" name="filtro-agenda">
-                        Confirmadas
-                    </label>
-                    <label class="opcion-agenda">
-                        <input type="radio" id="filtro-atendidas" name="filtro-agenda">
-                        Atendidas
-                    </label>
-                    <label class="opcion-agenda">
-                        <input type="radio" id="filtro-pendientes" name="filtro-agenda">
-                        Pendientes
-                    </label>
-                </div>
-            </fieldset>
-
-            <p class="ayuda-agenda" id="ayuda-agenda">Selecciona el nombre de un paciente para ver el detalle de su cita.</p>
-            <div class="tabla" role="region" aria-labelledby="titulo-citas" aria-describedby="ayuda-agenda" tabindex="0">
-                <table>
-                    <thead>
-                        <tr>
-                            <th scope="col">Hora</th>
-                            <th scope="col">Paciente</th>
-                            <th scope="col">Profesional</th>
-                            <th scope="col">Estado</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="cita-confirmada">
-                            <td>09:00</td>
-                            <td>
-                                <details class="detalle-cita">
-                                    <summary>Valentina Rojas</summary>
-                                    <p>Consulta de medicina general · Consultorio 101.</p>
-                                </details>
-                            </td>
-                            <td>Camila Torres</td>
-                            <td><span class="estado">Confirmada</span></td>
-                        </tr>
-                        <tr class="cita-atendida">
-                            <td>09:30</td>
-                            <td>
-                                <details class="detalle-cita">
-                                    <summary>Andrés López</summary>
-                                    <p>Control odontológico · Consultorio 202.</p>
-                                </details>
-                            </td>
-                            <td>Javier Ruiz</td>
-                            <td><span class="estado">Atendida</span></td>
-                        </tr>
-                        <tr class="cita-pendiente">
-                            <td>10:00</td>
-                            <td>
-                                <details class="detalle-cita">
-                                    <summary>Isabella Gómez</summary>
-                                    <p>Consulta de psicología · Consultorio 104.</p>
-                                </details>
-                            </td>
-                            <td>Sofía Castro</td>
-                            <td>
-                                <span class="estado pendiente antes-confirmar">Pendiente</span>
-                                <span class="estado despues-confirmar">Confirmada</span>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="sin-pendientes">No hay citas pendientes. Selecciona «Todas» para ver la agenda completa.</p>
-
-            <section class="confirmacion-agenda" aria-labelledby="titulo-confirmacion">
-                <h3 id="titulo-confirmacion">CONFIRMACIÓN DE EJEMPLO</h3>
-                <label class="opcion-agenda">
-                    <input type="checkbox" id="confirmar-isabella">
-                    Confirmar la cita de Isabella Gómez
-                </label>
-                <div role="status">
-                    <p class="antes-confirmar">Marca la casilla para actualizar el estado y el reporte.</p>
-                    <p class="despues-confirmar">La cita aparece confirmada. Desmarca la casilla para volver a Pendiente.</p>
-                </div>
-            </section>
-        </section>
-
-        <section class="seccion" id="especialidades" aria-labelledby="titulo-especialidades">
-            <h2 id="titulo-especialidades">ESPECIALIDADES</h2>
-            <div class="rejilla-cuatro">
-                <article class="tarjeta">
-                    <h3>Medicina general</h3>
-                    <p>Camila Torres · Consultorio 101</p>
-                </article>
-                <article class="tarjeta">
-                    <h3>Odontología</h3>
-                    <p>Javier Ruiz · Consultorio 202</p>
-                </article>
-                <article class="tarjeta">
-                    <h3>Psicología</h3>
-                    <p>Sofía Castro · Consultorio 104</p>
-                </article>
-                <article class="tarjeta">
-                    <h3>Ginecología</h3>
-                    <p>David Vargas · Consultorio 305</p>
-                </article>
-            </div>
-        </section>
-
-        <div class="resumen">
-            <section class="tarjeta">
-                <h2>PACIENTES</h2>
-                <p>3 pacientes registrados en la agenda de ejemplo.</p>
-            </section>
-            <section class="tarjeta">
-                <h2>HISTORIA CLÍNICA</h2>
-                <details>
-                    <summary>Ver atención de ejemplo</summary>
-                    <p>Andrés López asistió a un control odontológico. La consulta quedó registrada como atendida.</p>
-                </details>
-            </section>
-            <section class="tarjeta" id="reporte">
-                <h2>REPORTE DEL DÍA</h2>
-                <p class="antes-confirmar">3 citas en total. Una confirmada, una atendida y una pendiente.</p>
-                <p class="despues-confirmar">3 citas en total. Dos confirmadas, una atendida y ninguna pendiente.</p>
-            </section>
+        <div class="cabecera-seccion">
+            <h2>APARTADOS</h2>
+            <a class="boton" href="../citas/solicitar.html">Solicitar cita</a>
         </div>
+
+        <nav class="resumen accesos-panel" aria-label="Apartados de MEDICITAS">
+            <a class="tarjeta enlace-apartado" id="agenda" href="../citas/agenda.html">
+                <h2>CITAS MÉDICAS</h2>
+                <p>Filtra la agenda, revisa el detalle de una cita o prueba una confirmación.</p>
+            </a>
+            <a class="tarjeta enlace-apartado" id="pacientes" href="../pacientes/pacientes.html">
+                <h2>PACIENTES</h2>
+                <p>Consulta las fichas de tres pacientes de ejemplo.</p>
+            </a>
+            <a class="tarjeta enlace-apartado" id="especialidades" href="../especialidades/especialidades.html">
+                <h2>ESPECIALIDADES</h2>
+                <p>Conoce las cuatro áreas médicas y sus consultorios.</p>
+            </a>
+            <a class="tarjeta enlace-apartado" id="historia" href="../historias-clinicas/historias-clinicas.html">
+                <h2>HISTORIA CLÍNICA</h2>
+                <p>Revisa un ejemplo de atención registrada.</p>
+            </a>
+            <a class="tarjeta enlace-apartado" id="reporte" href="../reportes/reportes.html">
+                <h2>REPORTES</h2>
+                <p>Compara el resumen del día antes y después de confirmar una cita.</p>
+            </a>
+            <a class="tarjeta enlace-apartado" id="perfiles" href="../perfiles/perfiles.html">
+                <h2>PERFILES</h2>
+                <p>Consulta qué hace cada rol y qué apartado utiliza.</p>
+            </a>
+        </nav>
     </main>
 </body>
 </html>

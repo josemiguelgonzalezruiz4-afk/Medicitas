@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Reportes</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html">Panel</a>
+                <a href="../citas/agenda.html">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html">Historia clínica</a>
+                <a href="../reportes/reportes.html" aria-current="page">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
+                <a href="../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>REPORTES</h1>
+        <p class="introduccion">Revisa los resultados de las tres citas de la jornada de ejemplo.</p>
+
+        <nav class="enlaces reporte-vistas" aria-label="Vistas del reporte">
+            <a href="#reporte-base">Agenda inicial</a>
+            <a href="#confirmada">Después de confirmar a Isabella</a>
+        </nav>
+
+        <section class="seccion reporte-confirmado" id="confirmada" aria-labelledby="titulo-confirmada">
+            <h2 id="titulo-confirmada">DESPUÉS DE LA CONFIRMACIÓN</h2>
+            <p>La cita de Isabella Gómez pasó de pendiente a confirmada. El total se mantiene en 3 citas.</p>
+            <div class="resumen reporte-cifras">
+                <article class="tarjeta">
+                    <h3>Confirmadas</h3>
+                    <p>2</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Atendidas</h3>
+                    <p>1</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Pendientes</h3>
+                    <p>0</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion reporte-base" id="reporte-base" aria-labelledby="titulo-reporte-base">
+            <h2 id="titulo-reporte-base">AGENDA INICIAL</h2>
+            <p>El <time datetime="2026-12-02">2 de diciembre de 2026</time> hay 3 citas de ejemplo.</p>
+            <div class="resumen reporte-cifras">
+                <article class="tarjeta">
+                    <h3>Confirmadas</h3>
+                    <p>1</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Atendidas</h3>
+                    <p>1</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Pendientes</h3>
+                    <p>1</p>
+                </article>
+            </div>
+        </section>
+
+        <p class="seccion">
+            <a class="boton" href="../citas/agenda.html#agenda">Volver a la agenda</a>
+        </p>
+    </main>
+</body>
+</html>

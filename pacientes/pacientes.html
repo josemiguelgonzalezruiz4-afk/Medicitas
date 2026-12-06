@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Pacientes</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="../panel/panel.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Navegación principal">
+                <a href="../panel/panel.html">Panel</a>
+                <a href="../citas/agenda.html">Citas</a>
+                <a href="../especialidades/especialidades.html">Especialidades</a>
+                <a href="../pacientes/pacientes.html" aria-current="page">Pacientes</a>
+                <a href="../historias-clinicas/historias-clinicas.html">Historia clínica</a>
+                <a href="../reportes/reportes.html">Reportes</a>
+                <a href="../perfiles/perfiles.html">Perfiles</a>
+                <a href="../index.html">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>PACIENTES</h1>
+        <p class="introduccion">Fichas breves de los tres pacientes ficticios que aparecen en la agenda.</p>
+
+        <section class="tarjeta" aria-labelledby="titulo-directorio">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2 id="titulo-directorio">DIRECTORIO DE EJEMPLO</h2>
+                    <p>Abre un nombre para ver la ficha de ese paciente.</p>
+                </div>
+                <a class="boton" href="../citas/agenda.html#agenda">Consultar agenda</a>
+            </div>
+
+            <div class="tabla" role="region" aria-labelledby="titulo-directorio" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Paciente</th>
+                            <th scope="col">Código</th>
+                            <th scope="col">Especialidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="pac-valentina">
+                            <td>
+                                <details>
+                                    <summary>Valentina Rojas</summary>
+                                    <p>Consulta general con Camila Torres a las 09:00.</p>
+                                </details>
+                            </td>
+                            <td>DEMO-01</td>
+                            <td>Medicina general</td>
+                        </tr>
+                        <tr id="pac-andres">
+                            <td>
+                                <details>
+                                    <summary>Andrés López</summary>
+                                    <p>Control odontológico con Javier Ruiz a las 09:30.</p>
+                                    <p><a href="../historias-clinicas/historias-clinicas.html#atencion-andres">Ver atención registrada</a></p>
+                                </details>
+                            </td>
+                            <td>DEMO-02</td>
+                            <td>Odontología</td>
+                        </tr>
+                        <tr id="pac-isabella">
+                            <td>
+                                <details>
+                                    <summary>Isabella Gómez</summary>
+                                    <p>Consulta de psicología con Sofía Castro a las 10:00.</p>
+                                </details>
+                            </td>
+                            <td>DEMO-03</td>
+                            <td>Psicología</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
