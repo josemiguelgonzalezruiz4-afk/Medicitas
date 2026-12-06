@@ -6,37 +6,71 @@
     <title>MEDICITAS | Inicio</title>
     <link rel="stylesheet" href="recursos/estilos.css">
 </head>
-<body class="inicio">
-    <main class="portada">
-        <section class="presentacion" aria-labelledby="marca">
-            <h1 id="marca" class="marca">MEDICITAS</h1>
-            <p class="lema">Consulta tus citas médicas.</p>
-            <p>Una maqueta para mostrar cómo se organizan la agenda y la información básica de atención.</p>
-        </section>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="index.html"><span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS</a>
+            <nav class="enlaces" aria-label="Menú principal">
+                <a href="#acceso">Iniciar sesión</a>
+                <a href="#perfiles">Perfiles</a>
+            </nav>
+        </div>
+    </header>
 
-        <section class="acceso" aria-labelledby="titulo-acceso">
-            <h2 id="titulo-acceso">INICIO DE SESIÓN</h2>
-            <p id="ayuda-acceso">Usa datos ficticios para entrar al panel de muestra.</p>
+    <main class="contenedor inicio">
+        <div class="portada">
+            <section class="presentacion" aria-labelledby="titulo-inicio">
+                <p class="tipo">BOCETO INTERACTIVO</p>
+                <h1 id="titulo-inicio" class="lema">ORGANIZA TUS CITAS MÉDICAS</h1>
+                <p>Explora una agenda, prueba cómo se solicita una cita y consulta un resumen de la atención.</p>
+            </section>
 
-            <!-- Los campos carecen de name para que sus valores no viajen en la URL. -->
-            <form action="panel/panel.html" method="get" autocomplete="off" aria-describedby="ayuda-acceso">
-                <label for="perfil">Perfil</label>
-                <select id="perfil" required>
-                    <option value="">Selecciona un perfil</option>
-                    <option>Administrador</option>
-                    <option>Recepcionista</option>
-                    <option>Médico</option>
-                    <option>Paciente</option>
-                </select>
+            <section class="acceso" id="acceso" aria-labelledby="titulo-acceso">
+                <h2 id="titulo-acceso">INICIO DE SESIÓN</h2>
+                <p id="ayuda-acceso">Usa datos ficticios para entrar al panel de muestra.</p>
 
-                <label for="usuario">Usuario o correo</label>
-                <input id="usuario" type="text" required spellcheck="false" autocapitalize="none">
+                <!-- Los campos sin name no envían datos al abrir el panel. -->
+                <form action="panel/panel.html" method="get" autocomplete="off" aria-describedby="ayuda-acceso">
+                    <label for="perfil">Perfil</label>
+                    <select id="perfil" required>
+                        <option value="">Selecciona un perfil</option>
+                        <option>Administrador</option>
+                        <option>Recepcionista</option>
+                        <option>Médico</option>
+                        <option>Paciente</option>
+                    </select>
 
-                <label for="clave">Contraseña</label>
-                <input id="clave" type="password" required>
+                    <label for="usuario">Usuario o correo</label>
+                    <input id="usuario" type="text" required spellcheck="false" autocapitalize="none">
 
-                <button class="boton" type="submit">Entrar al panel de ejemplo</button>
-            </form>
+                    <label for="clave">Contraseña</label>
+                    <input id="clave" type="password" required>
+
+                    <button class="boton" type="submit">Entrar al panel de ejemplo</button>
+                </form>
+            </section>
+        </div>
+
+        <section class="seccion" id="perfiles" aria-labelledby="titulo-perfiles">
+            <h2 id="titulo-perfiles">PERFILES</h2>
+            <div class="rejilla-cuatro">
+                <article class="tarjeta">
+                    <h3>Administrador</h3>
+                    <p>Supervisa la actividad y consulta los reportes.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Recepcionista</h3>
+                    <p>Organiza la agenda y confirma las citas.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Médico</h3>
+                    <p>Consulta la agenda y registra las atenciones.</p>
+                </article>
+                <article class="tarjeta">
+                    <h3>Paciente</h3>
+                    <p>Solicita una cita y consulta su estado.</p>
+                </article>
+            </div>
         </section>
     </main>
 </body>

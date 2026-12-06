@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Solicitar cita</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <nav class="contenedor" aria-label="Navegación de solicitud">
+            <a class="marca" href="../index.html">
+                <span class="marca-simbolo" aria-hidden="true">+</span> MEDICITAS
+            </a>
+            <a href="../panel/panel.html#agenda">Volver a la agenda</a>
+        </nav>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>SOLICITAR CITA</h1>
+        <p class="introduccion" id="ayuda-solicitud">Elige una especialidad, una fecha y una hora de ejemplo para practicar la solicitud.</p>
+
+        <div class="resumen-cita">
+            <section class="tarjeta">
+                <h2>DATOS DE LA CITA</h2>
+                <!-- Los campos sin name permiten validar el ejemplo sin enviar sus valores. -->
+                <form action="../panel/panel.html#solicitud" method="get" autocomplete="off" aria-describedby="ayuda-solicitud">
+                    <label for="especialidad">Especialidad</label>
+                    <select id="especialidad" required>
+                        <option value="" selected disabled>Selecciona una especialidad</option>
+                        <option>Medicina general</option>
+                        <option>Odontología</option>
+                        <option>Psicología</option>
+                        <option>Ginecología</option>
+                    </select>
+
+                    <label for="fecha">Fecha</label>
+                    <input id="fecha" type="date" required>
+
+                    <label for="hora">Hora de ejemplo</label>
+                    <select id="hora" required>
+                        <option value="" selected disabled>Selecciona una hora</option>
+                        <option>09:00</option>
+                        <option>10:00</option>
+                        <option>14:00</option>
+                    </select>
+
+                    <button class="boton" type="submit">Ver ejemplo de solicitud</button>
+                </form>
+            </section>
+
+            <section class="tarjeta">
+                <h2>RECORRIDO DE LA CITA</h2>
+                <ol class="pasos">
+                    <li><strong>Solicitud.</strong> El paciente elige un horario. En el ejemplo, la cita queda pendiente.</li>
+                    <li><strong>Confirmación.</strong> Recepción revisa el horario y confirma la cita.</li>
+                    <li><strong>Atención.</strong> El médico atiende al paciente y registra la consulta.</li>
+                </ol>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
