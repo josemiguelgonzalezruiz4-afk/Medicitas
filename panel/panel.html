@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MEDICITAS | Panel</title>
+    <link rel="stylesheet" href="../recursos/estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor">
+            <a class="marca" href="../index.html">MEDICITAS</a>
+            <a href="../index.html">Volver al inicio</a>
+        </div>
+    </header>
+
+    <main class="contenedor panel">
+        <h1>PANEL PRINCIPAL</h1>
+        <p class="introduccion">Ejemplo de una jornada con datos ficticios.</p>
+
+        <section class="tarjeta agenda" aria-labelledby="titulo-citas">
+            <h2 id="titulo-citas">CITAS MÉDICAS</h2>
+            <p><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
+            <div class="tabla" role="region" aria-labelledby="titulo-citas" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Hora</th>
+                            <th scope="col">Paciente</th>
+                            <th scope="col">Profesional</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>09:00</td>
+                            <td>Valentina Rojas</td>
+                            <td>Camila Torres</td>
+                            <td><span class="estado">Confirmada</span></td>
+                        </tr>
+                        <tr>
+                            <td>09:30</td>
+                            <td>Andrés López</td>
+                            <td>Javier Ruiz</td>
+                            <td><span class="estado">Atendida</span></td>
+                        </tr>
+                        <tr>
+                            <td>10:00</td>
+                            <td>Isabella Gómez</td>
+                            <td>Sofía Castro</td>
+                            <td><span class="estado pendiente">Pendiente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="resumen">
+            <section class="tarjeta">
+                <h2>PACIENTES Y MÉDICOS</h2>
+                <p>3 pacientes en agenda. El equipo incluye medicina general, odontología, psicología y ginecología.</p>
+            </section>
+            <section class="tarjeta">
+                <h2>HISTORIA CLÍNICA</h2>
+                <p>Andrés López tiene un registro de ejemplo de su control odontológico.</p>
+            </section>
+            <section class="tarjeta">
+                <h2>REPORTE DEL DÍA</h2>
+                <p>3 citas en total. Una confirmada, una atendida y una pendiente.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
